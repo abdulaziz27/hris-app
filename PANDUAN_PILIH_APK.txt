@@ -1,0 +1,43 @@
+═══════════════════════════════════════════════════════════════
+   PANDUAN MEMILIH APK YANG TEPAT
+═══════════════════════════════════════════════════════════════
+
+📦 PILIHAN APK:
+
+1. app-android-universal.apk (126 MB) ⭐ REKOMENDASI
+   → Untuk SEMUA device Android
+   → Kompatibel dengan semua arsitektur (32-bit & 64-bit)
+   → Paling mudah, tidak perlu cek versi Android
+
+2. app-android-modern-64bit.apk (53.7 MB)
+   → Alternatif untuk device Android 5.0 ke atas
+   → Ukuran lebih kecil (hanya untuk 64-bit)
+
+3. app-android-lama-32bit.apk (44.7 MB)
+   → Alternatif untuk device Android 4.4 ke bawah
+   → Ukuran paling kecil (hanya untuk 32-bit)
+
+
+═══════════════════════════════════════════════════════════════
+   CARA INSTALL
+═══════════════════════════════════════════════════════════════
+
+⭐ REKOMENDASI: Download app-android-universal.apk (paling mudah!)
+
+1. Download APK yang sesuai
+2. Buka file manager → Tap file APK
+3. Jika muncul "Install blocked":
+   Settings → Security → Aktifkan "Unknown Sources"
+4. Tap "Install" → Tunggu → Tap "Open"
+
+
+═══════════════════════════════════════════════════════════════
+   TIPS
+═══════════════════════════════════════════════════════════════
+
+⚠️ Jangan install lebih dari 1 versi APK
+⚠️ Jika gagal install, coba versi universal
+⚠️ Pastikan storage cukup (minimal 150 MB)
+
+
+═══════════════════════════════════════════════════════════════
